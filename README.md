@@ -1,29 +1,43 @@
-<div align="center">
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:06B6D4&height=160&section=header&text=Nawaphat&fontSize=42&fontColor=ffffff" alt="Nawaphat" />
+</p>
 
-# 👋 Hey there, I'm Nawaphat!
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=nawaphat1411&style=flat-square&color=4F46E5&label=views" alt="Profile views" />
+</p>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Building+useful+%26+practical+projects;Exploring+Web+%26+Python+development;Always+learning%2C+always+shipping+%F0%9F%9A%80" alt="Typing SVG" />
-</a>
+### About Me
 
-<br />
+- 💻 Building practical tools and everyday software
+- 🌱 Learning and leveling up my engineering craft
+- 🤝 Open to collaborations and interesting ideas
+- 📍 Thailand
 
-<img src="https://capsule-render.vercel.app/api?type=wave&color=0:4F46E5,50:0EA5E9,100:06B6D4&height=150&section=header&animation=twinkling" alt="Header wave banner" />
+### Tech Stack
 
-<a href="https://github.com/nawaphat1411">
-  <img src="https://komarev.com/ghpvc/?username=nawaphat1411&style=for-the-badge&color=4F46E5&label=PROFILE+VIEWS" alt="Profile views" />
-</a>
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=000000" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+</p>
 
-</div>
+### GitHub Stats
 
----
+<p align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=nawaphat1411&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nawaphat1411&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</p>
 
-## 🚀 About Me
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=nawaphat1411&theme=tokyonight&no-frame=true&row=1&column=7" alt="GitHub trophies" />
+</p>
 
-```python
-developer = {
-    "name": "Nawaphat",
-    "location": "Thailand 🇹🇭",
-    "focus": ["Practical Tools", "Web & Scripting", "Clean Code"],
-    "mindset": "Keep learning, keep building, open to cool collaborations",
-}
+### Connect
+
+<p>
+  <a href="https://github.com/nawaphat1411">
+    <img src="https://img.shields.io/badge/GitHub-nawaphat1411-181717?style=flat-square&logo=github" alt="GitHub" />
+  </a>
+</p>
